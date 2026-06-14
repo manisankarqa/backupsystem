@@ -1,0 +1,209 @@
+2026-06-14T17:21:25.994+05:30  INFO 19168 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Starting BackupsystemApplication using Java 17.0.12 with PID 19168 (E:\Mani\backupsystem\target\classes started by Satoru Gojo in E:\Mani\backupsystem)
+2026-06-14T17:21:26.001+05:30  INFO 19168 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T17:21:26.101+05:30  INFO 19168 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-14T17:21:26.102+05:30  INFO 19168 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-14T17:21:27.481+05:30  INFO 19168 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T17:21:27.599+05:30  INFO 19168 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 94 ms. Found 2 JPA repository interfaces.
+2026-06-14T17:21:28.368+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T17:21:28.395+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T17:21:28.395+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-14T17:21:28.492+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T17:21:28.493+05:30  INFO 19168 --- [backupsystem] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2390 ms
+2026-06-14T17:21:28.782+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T17:21:28.861+05:30  INFO 19168 --- [backupsystem] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-14T17:21:28.920+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T17:21:29.500+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T17:21:29.542+05:30  INFO 19168 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T17:21:30.075+05:30  INFO 19168 --- [backupsystem] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@19778b88
+2026-06-14T17:21:30.080+05:30  INFO 19168 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T17:21:30.258+05:30  INFO 19168 --- [backupsystem] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T17:21:31.330+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T17:21:31.439+05:30  INFO 19168 --- [backupsystem] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:21:31.968+05:30  WARN 19168 --- [backupsystem] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T17:21:32.454+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-14T17:21:32.553+05:30  INFO 19168 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T17:21:32.578+05:30  INFO 19168 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Started BackupsystemApplication in 7.375 seconds (process running for 8.654)
+2026-06-14T17:22:24.412+05:30  INFO 19168 --- [backupsystem] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T17:22:24.413+05:30  INFO 19168 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T17:22:24.415+05:30  INFO 19168 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-14T17:22:26.186+05:30  INFO 19168 --- [backupsystem] [http-nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 468 ms
+2026-06-14T17:24:01.640+05:30  INFO 19168 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-14T17:24:01.685+05:30  INFO 19168 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-14T17:24:01.775+05:30  INFO 19168 --- [backupsystem] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-14T17:24:01.790+05:30  INFO 19168 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:24:01.808+05:30  INFO 19168 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T17:24:01.837+05:30  INFO 19168 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-14T17:27:27.703+05:30  INFO 3108 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Starting BackupsystemApplication using Java 17.0.12 with PID 3108 (E:\Mani\backupsystem\target\classes started by Satoru Gojo in E:\Mani\backupsystem)
+2026-06-14T17:27:27.707+05:30  INFO 3108 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T17:27:27.783+05:30  INFO 3108 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-14T17:27:27.784+05:30  INFO 3108 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-14T17:27:29.125+05:30  INFO 3108 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T17:27:29.224+05:30  INFO 3108 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 2 JPA repository interfaces.
+2026-06-14T17:27:30.159+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T17:27:30.184+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T17:27:30.185+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-14T17:27:30.281+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T17:27:30.282+05:30  INFO 3108 --- [backupsystem] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2497 ms
+2026-06-14T17:27:30.549+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T17:27:30.673+05:30  INFO 3108 --- [backupsystem] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-14T17:27:30.743+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T17:27:31.257+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T17:27:31.324+05:30  INFO 3108 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T17:27:31.935+05:30  INFO 3108 --- [backupsystem] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e433ab6
+2026-06-14T17:27:31.940+05:30  INFO 3108 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T17:27:32.124+05:30  INFO 3108 --- [backupsystem] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T17:27:33.640+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T17:27:33.753+05:30  INFO 3108 --- [backupsystem] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:27:34.518+05:30  WARN 3108 --- [backupsystem] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T17:27:35.388+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-14T17:27:35.481+05:30  INFO 3108 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T17:27:35.508+05:30  INFO 3108 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Started BackupsystemApplication in 8.568 seconds (process running for 9.853)
+2026-06-14T17:27:57.330+05:30  INFO 3108 --- [backupsystem] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T17:27:57.331+05:30  INFO 3108 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T17:27:57.335+05:30  INFO 3108 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-06-14T17:27:58.981+05:30  INFO 3108 --- [backupsystem] [http-nio-8080-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 452 ms
+2026-06-14T17:30:37.592+05:30  INFO 3108 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-14T17:30:37.600+05:30  INFO 3108 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-14T17:30:37.687+05:30  INFO 3108 --- [backupsystem] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-14T17:30:37.701+05:30  INFO 3108 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:30:37.713+05:30  INFO 3108 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T17:30:37.736+05:30  INFO 3108 --- [backupsystem] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-14T17:31:58.625+05:30  INFO 18260 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Starting BackupsystemApplication using Java 17.0.12 with PID 18260 (E:\Mani\backupsystem\target\classes started by Satoru Gojo in E:\Mani\backupsystem)
+2026-06-14T17:31:58.627+05:30  INFO 18260 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T17:31:58.713+05:30  INFO 18260 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-14T17:31:58.714+05:30  INFO 18260 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-14T17:31:59.997+05:30  INFO 18260 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T17:32:00.118+05:30  INFO 18260 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 90 ms. Found 2 JPA repository interfaces.
+2026-06-14T17:32:01.120+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T17:32:01.141+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T17:32:01.142+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-14T17:32:01.242+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T17:32:01.243+05:30  INFO 18260 --- [backupsystem] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2528 ms
+2026-06-14T17:32:01.491+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T17:32:01.603+05:30  INFO 18260 --- [backupsystem] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-14T17:32:01.672+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T17:32:02.039+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T17:32:02.096+05:30  INFO 18260 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T17:32:02.587+05:30  INFO 18260 --- [backupsystem] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@699cc636
+2026-06-14T17:32:02.592+05:30  INFO 18260 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T17:32:02.771+05:30  INFO 18260 --- [backupsystem] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T17:32:04.489+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T17:32:04.588+05:30  INFO 18260 --- [backupsystem] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:32:05.221+05:30  WARN 18260 --- [backupsystem] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T17:32:05.795+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-14T17:32:05.863+05:30  INFO 18260 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T17:32:05.882+05:30  INFO 18260 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Started BackupsystemApplication in 7.949 seconds (process running for 9.202)
+2026-06-14T17:32:22.886+05:30  INFO 18260 --- [backupsystem] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T17:32:22.888+05:30  INFO 18260 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T17:32:22.892+05:30  INFO 18260 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-06-14T17:32:24.739+05:30  INFO 18260 --- [backupsystem] [http-nio-8080-exec-6] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 525 ms
+2026-06-14T17:32:29.582+05:30  INFO 18260 --- [backupsystem] [RMI TCP Connection(4)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-14T17:32:29.590+05:30  INFO 18260 --- [backupsystem] [RMI TCP Connection(4)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-14T17:32:29.682+05:30  INFO 18260 --- [backupsystem] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-14T17:32:29.693+05:30  INFO 18260 --- [backupsystem] [RMI TCP Connection(4)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:32:29.702+05:30  INFO 18260 --- [backupsystem] [RMI TCP Connection(4)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T17:32:29.721+05:30  INFO 18260 --- [backupsystem] [RMI TCP Connection(4)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-14T17:38:22.149+05:30  INFO 18364 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Starting BackupsystemApplication using Java 17.0.12 with PID 18364 (E:\Mani\backupsystem\target\classes started by Satoru Gojo in E:\Mani\backupsystem)
+2026-06-14T17:38:22.153+05:30  INFO 18364 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T17:38:22.273+05:30  INFO 18364 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-14T17:38:22.274+05:30  INFO 18364 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-14T17:38:23.546+05:30  INFO 18364 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T17:38:23.642+05:30  INFO 18364 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 2 JPA repository interfaces.
+2026-06-14T17:38:24.541+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T17:38:24.567+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T17:38:24.567+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-14T17:38:24.686+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T17:38:24.686+05:30  INFO 18364 --- [backupsystem] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2410 ms
+2026-06-14T17:38:24.975+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T17:38:25.100+05:30  INFO 18364 --- [backupsystem] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-14T17:38:25.180+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T17:38:25.657+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T17:38:25.715+05:30  INFO 18364 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T17:38:26.425+05:30  INFO 18364 --- [backupsystem] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e903d11
+2026-06-14T17:38:26.433+05:30  INFO 18364 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T17:38:26.619+05:30  INFO 18364 --- [backupsystem] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T17:38:28.069+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T17:38:28.232+05:30  INFO 18364 --- [backupsystem] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T17:38:28.973+05:30  WARN 18364 --- [backupsystem] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T17:38:29.610+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-14T17:38:29.698+05:30  INFO 18364 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T17:38:29.721+05:30  INFO 18364 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Started BackupsystemApplication in 8.353 seconds (process running for 9.333)
+2026-06-14T17:38:42.093+05:30  INFO 18364 --- [backupsystem] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T17:38:42.094+05:30  INFO 18364 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T17:38:42.098+05:30  INFO 18364 --- [backupsystem] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-06-14T18:46:17.650+05:30  INFO 18364 --- [backupsystem] [RMI TCP Connection(71)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-14T18:46:17.751+05:30  INFO 18364 --- [backupsystem] [RMI TCP Connection(71)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-14T18:46:17.825+05:30  INFO 18364 --- [backupsystem] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-14T18:46:17.866+05:30  INFO 18364 --- [backupsystem] [RMI TCP Connection(71)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T18:46:17.898+05:30  INFO 18364 --- [backupsystem] [RMI TCP Connection(71)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T18:46:17.907+05:30  INFO 18364 --- [backupsystem] [RMI TCP Connection(71)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-14T18:50:38.662+05:30  INFO 6596 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Starting BackupsystemApplication using Java 17.0.12 with PID 6596 (E:\Mani\backupsystem\target\classes started by Satoru Gojo in E:\Mani\backupsystem)
+2026-06-14T18:50:38.666+05:30  INFO 6596 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T18:50:38.737+05:30  INFO 6596 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-14T18:50:38.738+05:30  INFO 6596 --- [backupsystem] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-14T18:50:39.746+05:30  INFO 6596 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T18:50:39.820+05:30  INFO 6596 --- [backupsystem] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 2 JPA repository interfaces.
+2026-06-14T18:50:40.391+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T18:50:40.409+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T18:50:40.410+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-14T18:50:40.477+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T18:50:40.478+05:30  INFO 6596 --- [backupsystem] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1739 ms
+2026-06-14T18:50:40.660+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T18:50:40.739+05:30  INFO 6596 --- [backupsystem] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-14T18:50:40.795+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T18:50:41.104+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T18:50:41.144+05:30  INFO 6596 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T18:50:41.518+05:30  INFO 6596 --- [backupsystem] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@add483d
+2026-06-14T18:50:41.521+05:30  INFO 6596 --- [backupsystem] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T18:50:41.621+05:30  INFO 6596 --- [backupsystem] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T18:50:42.621+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T18:50:42.683+05:30  INFO 6596 --- [backupsystem] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T18:50:43.099+05:30  WARN 6596 --- [backupsystem] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T18:50:43.546+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-14T18:50:43.597+05:30  INFO 6596 --- [backupsystem] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T18:50:43.612+05:30  INFO 6596 --- [backupsystem] [restartedMain] c.d.b.BackupsystemApplication            : Started BackupsystemApplication in 5.494 seconds (process running for 6.352)
+2026-06-14T18:52:40.781+05:30  INFO 6596 --- [backupsystem] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T18:52:40.782+05:30  INFO 6596 --- [backupsystem] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T18:52:40.785+05:30  INFO 6596 --- [backupsystem] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-14T19:08:28.154+05:30  WARN 6596 --- [backupsystem] [http-nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-06-14T19:12:53.068+05:30  INFO 6596 --- [backupsystem] [RMI TCP Connection(25)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-14T19:12:53.148+05:30  INFO 6596 --- [backupsystem] [RMI TCP Connection(25)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-14T19:12:53.229+05:30  INFO 6596 --- [backupsystem] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-14T19:12:53.263+05:30  INFO 6596 --- [backupsystem] [RMI TCP Connection(25)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T19:12:53.311+05:30  INFO 6596 --- [backupsystem] [RMI TCP Connection(25)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T19:12:53.347+05:30  INFO 6596 --- [backupsystem] [RMI TCP Connection(25)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
